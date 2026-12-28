@@ -1,66 +1,46 @@
-<div align="center">
+<h1 align="center">Hi there, I'm Neja Bahru! 👋</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:300A24,60:0B4F6C,100:36BCF7&text=NEJA%20BAHRU&fontSize=52&fontColor=ffffff&fontAlign=50&fontAlignY=40&animation=fadeIn&desc=neja%40dev%3A~%24&descSize=18&descAlignY=62" width="100%" alt="Neja Bahru" />
+<h3 align="center">Software Engineering student and aspiring full-stack developer</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=900&color=00FF9C&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Aspiring+Full-Stack+Developer;Building+web+and+desktop+apps" alt="Software Engineering student, aspiring full-stack developer" />
+<p align="left"><img src="https://komarev.com/ghpvc/?username=nib2728&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></p>
 
-<br/>
+<img align="right" width="250" alt="Animated sticker" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
 
-<img src="https://img.shields.io/badge/NEJA@DEV-SOFTWARE_ENGINEERING-36BCF7?style=for-the-badge&labelColor=300A24" alt="Software Engineering" />
-<img src="https://komarev.com/ghpvc/?username=nib2728&label=PROFILE+VISITS&color=C678FF&style=for-the-badge" alt="Profile visits" />
+- 🔭 I’m currently working on **personal software projects**
 
-<br/><br/>
+- 🌱 I’m learning **Node.js, Express and database design**
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal showing Neja Bahru's profile" />
+- 👨‍💻 My projects are at [github.com/nib2728](https://github.com/nib2728?tab=repositories)
 
+- 💬 Ask me about **Java, React and MySQL**
 
-</div>
+<br clear="both"/>
 
-## About
+<h3 align="left">Languages and tools:</h3>
 
-I build web and desktop applications, work with databases, and enjoy solving real-world problems through software.
+<p align="left"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML" title="HTML" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS" title="CSS" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" title="React" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original-wordmark.svg" alt="Java" title="Java" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" title="MySQL" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="40" height="40"/></p>
 
-## Skills
+<p align="left">Also: Java Swing and JDBC</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,java,mysql,git,github&theme=dark" alt="HTML, CSS, JavaScript, React, Java, MySQL, Git, GitHub" />
+<h3 align="left">Projects:</h3>
 
-| Area | Tools |
-| --- | --- |
-| Web | HTML, CSS, JavaScript, React |
-| Desktop | Java, Java Swing |
-| Data | SQL, MySQL, JDBC |
-| Workflow | Git, GitHub |
+- **Employee Management System:** Java Swing and MySQL app for employees, attendance, departments, leaves and salaries.
+- **Portfolio Website:** my personal portfolio, built with React.
+- **Student Management System:** manages student information and academic records.
 
-## Projects
+<h3 align="left">GitHub stats:</h3>
 
-### Employee Management System
-A desktop application for managing employees, attendance, departments, leaves and salaries.<br>
-`Java Swing` `MySQL`
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=nib2728&show_icons=true&theme=radical" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nib2728&layout=compact&theme=radical" alt="Top languages" />
+</p>
 
-### Portfolio Website
-A personal portfolio that showcases my skills and projects.<br>
-`React`
+<p align="center"><img src="https://streak-stats.demolab.com?user=nib2728&theme=radical" alt="Contribution streak" /></p>
 
-### Student Management System
-A project focused on managing student information and academic records.
+<h3 align="left">Connect with me:</h3>
 
-## Currently
-
-- Improving my React and JavaScript skills
-- Learning backend development with Node.js and Express
-- Getting better at database design and software development
-- Building personal projects and practising Git and GitHub
-
-## GitHub activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=nib2728&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nib2728&theme=github-compact&hide_border=true" width="100%" alt="Contribution graph" />
-
-</div>
-
----
-
-[See all my repositories](https://github.com/nib2728?tab=repositories)
+<p align="left">
+<a href="https://www.linkedin.com/in/neja-bahru-9ab56b454"><img src="https://img.shields.io/badge/LinkedIn-Neja%20Bahru-0A66C2?style=for-the-badge" alt="LinkedIn: Neja Bahru" /></a>
+<a href="mailto:nejato540@gmail.com"><img src="https://img.shields.io/badge/Email-nejato540%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email nejato540@gmail.com" /></a>
+<a href="https://t.me/Swenib1"><img src="https://img.shields.io/badge/Telegram-%40Swenib1-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram @Swenib1" /></a>
+</p>
