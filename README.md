@@ -30,11 +30,6 @@
 
 <h3 align="left">GitHub stats:</h3>
 
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nib2728&show_icons=true&theme=radical" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nib2728&layout=compact&theme=radical" alt="Top languages" />
-</p>
-
 <p align="center"><img src="https://streak-stats.demolab.com?user=nib2728&theme=radical" alt="Contribution streak" /></p>
 
 <h3 align="left">Connect with me:</h3>
