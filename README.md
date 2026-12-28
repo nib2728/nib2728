@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Neja Bahru! 👋</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=2F81F7&text=Hi%20there,%20I'm%20Neja%20Bahru%20👋&fontSize=48&fontColor=ffffff&fontAlignY=38" width="100%" alt="Hi there, I'm Neja Bahru 👋" />
 
 <h3 align="center">Software Engineering student and aspiring full-stack developer</h3>
 
